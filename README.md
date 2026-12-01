@@ -1,6 +1,6 @@
 # EX. No.3.1. CREATE 3D MODEL FROM ORTHOGRAPHIC PROJECTION
-## DATE:
-04/11/2026
+## DATE: 04/11/26
+
 ## AIM:
 To create a 3D model from given orthographic projection.
 
